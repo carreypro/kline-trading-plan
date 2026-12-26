@@ -1,0 +1,14 @@
+{
+  "schema": "flusso.strategy/v1",
+  "name": "Linear position cap check",
+  "summary": "Compare percentage caps in common units, apply lot rounding and check margin and estimated stop loss against a worked example.",
+  "kind": "prompt",
+  "markets": [
+    "crypto-spot",
+    "crypto-perpetuals",
+    "futures"
+  ],
+  "strategyType": "directional",
+  "decision": "rules",
+  "prompt": "references/plan-framework.md"
+}
